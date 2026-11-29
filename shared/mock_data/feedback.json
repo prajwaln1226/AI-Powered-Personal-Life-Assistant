@@ -1,0 +1,9 @@
+{
+  "task_id": "t001",
+  "date": "2026-12-01",
+  "status": "completed",
+  "actual_duration_minutes": 40,
+  "difficulty": 3,
+  "energy_level": 4,
+  "feedback": "The task was manageable"
+}

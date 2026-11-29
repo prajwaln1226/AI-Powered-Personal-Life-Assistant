@@ -1,0 +1,12 @@
+[
+  {
+    "goal_id": "g001",
+    "user_id": "u001",
+    "title": "Learn Python",
+    "description": "Practice beginner Python",
+    "category": "education",
+    "priority": 5,
+    "deadline": "2026-12-31",
+    "status": "active"
+  }
+]

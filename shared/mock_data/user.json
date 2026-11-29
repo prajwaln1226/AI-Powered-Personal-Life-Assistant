@@ -1,0 +1,13 @@
+{
+  "user_id": "u001",
+  "name": "Demo User",
+  "age": 21,
+  "occupation": "student",
+  "timezone": "Asia/Kolkata",
+  "preferences": {
+    "wake_up_time": "07:00",
+    "sleep_time": "23:00",
+    "preferred_study_time": "evening",
+    "fitness_level": "beginner"
+  }
+}

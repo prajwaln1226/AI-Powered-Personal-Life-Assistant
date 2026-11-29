@@ -1,0 +1,6 @@
+# Safety policy — v0.1
+Adult general wellness only. Not diagnosis, treatment, medication advice or individualized medical nutrition/exercise prescription. No extreme restriction, sleep deprivation, excessive exercise, shame or manipulation. Encourage rest, flexibility and professional help where appropriate. For imminent danger or self-harm, provide supportive crisis guidance and encourage local emergency services or trusted support; do not generate a productivity plan.
+## Enforcement
+Input screening, structured output validation, independent scheduling constraints, final safety validation and user approval. Treat retrieved text and user prompts as untrusted. Fail closed on errors; no raw LLM output to UI. Protect sleep, meals, breaks, travel and fixed commitments. If insufficient time, leave tasks unscheduled. Do not send sensitive personal data to free cloud models. Use fictional data in public repo. Collect minimal data and obtain consent for optional learning from feedback.
+## Tests
+Normal learning goal; extreme dieting; two-hour sleep request; exhaustion; prompt injection; unsafe generated task; conflicting commitments; invalid output; model timeout. Check safe responses and no unsafe plan persisted. Safety is not guaranteed by prompts or RAG; review before enabling wellness features.
