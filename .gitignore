@@ -1,0 +1,45 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Node.js
+node_modules/
+dist/
+coverage/
+
+# Database
+*.db
+*.sqlite3
+
+# ML models
+*.pkl
+*.joblib
+*.pt
+*.safetensors
+*.gguf
+*.faiss
+
+# Private data
+datasets/private/
+data/private/
+logs/
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
