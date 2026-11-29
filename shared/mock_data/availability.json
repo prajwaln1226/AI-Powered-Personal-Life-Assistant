@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-01",
+  "timezone": "Asia/Kolkata",
+  "available_windows": [
+    {
+      "start": "17:00",
+      "end": "19:00"
+    }
+  ],
+  "fixed_commitments": [
+    {
+      "title": "College",
+      "start": "09:00",
+      "end": "16:00"
+    },
+    {
+      "title": "Dinner",
+      "start": "19:00",
+      "end": "20:00"
+    }
+  ]
+}

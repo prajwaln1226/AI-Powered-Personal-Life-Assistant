@@ -1,0 +1,11 @@
+[
+  {
+    "task_id": "t001",
+    "goal_id": "g001",
+    "title": "Practice Python loops",
+    "category": "education",
+    "duration_minutes": 45,
+    "priority": 5,
+    "status": "pending"
+  }
+]
