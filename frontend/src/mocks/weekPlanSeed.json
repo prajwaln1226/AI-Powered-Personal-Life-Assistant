@@ -1,0 +1,17 @@
+{
+  "_note": "Seed used by the mock server to create Schedule items (section 8.1 format) for the current week. days: 0 = Monday ... 6 = Sunday.",
+  "entries": [
+    {"task_id": 41, "days": [0,1,2,3,4,5,6], "start_time": "06:45", "end_time": "07:05", "source": "planner", "explanation": "Short walk right after waking makes it easy to keep. You completed it on most days last week."},
+    {"task_id": 42, "days": [0,1,2,3,4,5,6], "start_time": "07:30", "end_time": "07:50", "source": "planner", "explanation": "Breakfast before leaving for college keeps your energy up for morning classes."},
+    {"task_id": 40, "days": [0,1,2,3,4], "start_time": "09:00", "end_time": "16:00", "source": "user", "explanation": "Fixed commitment from your profile."},
+    {"task_id": 44, "days": [0,1,2,3,4], "start_time": "16:30", "end_time": "16:45", "source": "planner", "explanation": "A short break after college before anything demanding."},
+    {"task_id": 43, "days": [0,1,2,3,4], "start_time": "17:30", "end_time": "18:00", "source": "planner", "explanation": "Moved to the evening: you finish 85% of evening workouts but only 32% of 7 AM ones."},
+    {"task_id": 45, "days": [0,1,2,3,4], "start_time": "18:30", "end_time": "20:30", "source": "planner", "explanation": "Your highest-priority goal gets your most reliable focus window, after exercise."},
+    {"task_id": 46, "days": [0,1,2,3,4,5,6], "start_time": "20:30", "end_time": "21:00", "source": "planner", "explanation": "Dinner at least 90 minutes before sleep."},
+    {"task_id": 47, "days": [0,2,4], "start_time": "21:00", "end_time": "21:45", "source": "planner", "explanation": "Light, short practice three evenings a week keeps placement prep steady without overload."},
+    {"task_id": 48, "days": [0,1,2,3,4,5,6], "start_time": "22:00", "end_time": "22:30", "source": "planner", "explanation": "Protects your 10:30 PM sleep goal: screens off 30 minutes before bed."},
+    {"task_id": 50, "days": [5], "start_time": "10:00", "end_time": "11:30", "source": "planner", "explanation": "Weekend revision locks in the week's Java and DSA topics."},
+    {"task_id": 49, "days": [5], "start_time": "15:00", "end_time": "16:00", "source": "planner", "explanation": "Saturday afternoon is free in your calendar and you've marked it as high-energy."},
+    {"task_id": 51, "days": [6], "start_time": "08:00", "end_time": "08:45", "source": "planner", "explanation": "Lighter activity on Sunday: rest days count too."}
+  ]
+}

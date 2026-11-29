@@ -1,0 +1,18 @@
+[
+  {"id": 31, "goal_id": 12, "title": "Java fundamentals", "order_index": 1, "target_date": "2026-12-31", "status": "completed"},
+  {"id": 32, "goal_id": 12, "title": "Advanced Java", "order_index": 2, "target_date": "2027-01-31", "status": "in_progress"},
+  {"id": 33, "goal_id": 12, "title": "Data structures", "order_index": 3, "target_date": "2027-02-28", "status": "pending"},
+  {"id": 34, "goal_id": 12, "title": "Algorithms", "order_index": 4, "target_date": "2027-03-31", "status": "pending"},
+  {"id": 35, "goal_id": 12, "title": "Advanced DSA", "order_index": 5, "target_date": "2027-04-30", "status": "pending"},
+  {"id": 36, "goal_id": 12, "title": "Interview preparation", "order_index": 6, "target_date": "2027-05-31", "status": "pending"},
+  {"id": 41, "goal_id": 13, "title": "3 days a week, 20 minutes", "order_index": 1, "target_date": "2026-12-15", "status": "completed"},
+  {"id": 42, "goal_id": 13, "title": "4 days a week, 25 minutes", "order_index": 2, "target_date": "2027-01-15", "status": "in_progress"},
+  {"id": 43, "goal_id": 13, "title": "5 days a week, 30 minutes", "order_index": 3, "target_date": "2027-02-28", "status": "pending"},
+  {"id": 51, "goal_id": 14, "title": "Screens off by 10:00 PM", "order_index": 1, "target_date": "2026-12-10", "status": "completed"},
+  {"id": 52, "goal_id": 14, "title": "Asleep by 10:30 PM, 5 nights a week", "order_index": 2, "target_date": "2027-01-31", "status": "in_progress"},
+  {"id": 61, "goal_id": 15, "title": "Resume and LinkedIn ready", "order_index": 1, "target_date": "2027-01-15", "status": "pending"},
+  {"id": 62, "goal_id": 15, "title": "Aptitude practice", "order_index": 2, "target_date": "2027-03-31", "status": "pending"},
+  {"id": 63, "goal_id": 15, "title": "Mock interviews", "order_index": 3, "target_date": "2027-06-15", "status": "pending"},
+  {"id": 71, "goal_id": 16, "title": "Breakfast every day", "order_index": 1, "target_date": "2026-12-31", "status": "in_progress"},
+  {"id": 72, "goal_id": 16, "title": "Protein in every meal", "order_index": 2, "target_date": "2027-03-31", "status": "pending"}
+]

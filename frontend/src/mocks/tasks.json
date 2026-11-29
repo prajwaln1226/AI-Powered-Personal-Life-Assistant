@@ -1,0 +1,14 @@
+[
+  {"id": 40, "user_id": 1, "goal_id": null, "title": "College", "category": "education", "duration_min": 420, "priority": 1, "status": "pending"},
+  {"id": 41, "user_id": 1, "goal_id": 13, "title": "Morning walk", "category": "health", "duration_min": 20, "priority": 3, "status": "pending"},
+  {"id": 42, "user_id": 1, "goal_id": 16, "title": "Breakfast", "category": "diet", "duration_min": 20, "priority": 2, "status": "pending"},
+  {"id": 43, "user_id": 1, "goal_id": 13, "title": "Evening workout", "category": "fitness", "duration_min": 30, "priority": 2, "status": "pending"},
+  {"id": 44, "user_id": 1, "goal_id": 16, "title": "Snack and water break", "category": "diet", "duration_min": 15, "priority": 3, "status": "pending"},
+  {"id": 45, "user_id": 1, "goal_id": 12, "title": "Java + DSA practice", "category": "education", "duration_min": 120, "priority": 1, "status": "pending"},
+  {"id": 46, "user_id": 1, "goal_id": 16, "title": "Dinner", "category": "diet", "duration_min": 30, "priority": 2, "status": "pending"},
+  {"id": 47, "user_id": 1, "goal_id": 15, "title": "Aptitude practice", "category": "career", "duration_min": 45, "priority": 2, "status": "pending"},
+  {"id": 48, "user_id": 1, "goal_id": 14, "title": "Wind-down, screens off", "category": "sleep", "duration_min": 30, "priority": 1, "status": "pending"},
+  {"id": 49, "user_id": 1, "goal_id": 15, "title": "Mock interview practice", "category": "career", "duration_min": 60, "priority": 2, "status": "pending"},
+  {"id": 50, "user_id": 1, "goal_id": 12, "title": "Weekly revision", "category": "education", "duration_min": 90, "priority": 2, "status": "pending"},
+  {"id": 51, "user_id": 1, "goal_id": 13, "title": "Long walk or cycling", "category": "fitness", "duration_min": 45, "priority": 3, "status": "pending"}
+]
