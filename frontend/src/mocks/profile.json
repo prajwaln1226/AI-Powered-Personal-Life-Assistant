@@ -1,0 +1,15 @@
+{
+  "user_id": 1,
+  "wake_time": "06:30",
+  "sleep_time": "22:30",
+  "activity_level": "low",
+  "diet_preferences": ["vegetarian"],
+  "availability": [
+    {"day": "mon", "start_time": "09:00", "end_time": "16:00", "label": "college"},
+    {"day": "tue", "start_time": "09:00", "end_time": "16:00", "label": "college"},
+    {"day": "wed", "start_time": "09:00", "end_time": "16:00", "label": "college"},
+    {"day": "thu", "start_time": "09:00", "end_time": "16:00", "label": "college"},
+    {"day": "fri", "start_time": "09:00", "end_time": "16:00", "label": "college"}
+  ],
+  "preferences": {"workout_time": "evening", "study_block_min": 60}
+}
